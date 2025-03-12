@@ -63,7 +63,7 @@ References:
 4. Read the examples carefully. There may be something in them that is not explicitly stated in the assignment itself.
 5. You may encounter inconsistencies when something new in a condition or example contradicts something you already know. If you come across something like this, try to figure it out. If you can't, put it in the list of open questions and you'll find the answer as you go. Don't leave any open questions unanswered.
 6. If a task seems incomprehensible or impossible, remember that it isn't: you're just seeing it that way. Try to deconstruct it, and certain parts will become clear.
-7. You'll encounter various tasks along the way. Those marked with an asterisk (\*) are for the most meticulous and curious students. These tasks are more difficult and optional, but they'll help you gain additional experience and knowledge.
+7. You'll encounter various tasks along the way. The bonus tasks are for the most meticulous and curious students. These tasks are more difficult and optional, but they'll help you gain additional experience and knowledge.
 8. Don't try to cheat the system or the people around you. After all, you're only fooling yourself.
 9. Got a question? Ask your peers.
 10. When you ask someone for help, always make sure you understand why, how, and for what purpose. Otherwise, the help won't help you.
