@@ -171,8 +171,8 @@ To accomplish this task, you need to map out your career path for the next 3-5 y
 
 ### Career Goals
 
-1. Make a chart of your career goals for 1-2 years and 4-5 years.
-1. In the first column, describe your current career status.
-1. Leave the second column blank for now.
-1. In the third column, write where you want to be in 5 years and what is important to you in your job. Your answers should be based on your values and your career balance wheel.
+1. Create a table of your career goal with three columns.
+2. In the first column (Today - Point A), describe your current career status.
+3. Leave the second column (2-3 years) empty for now.
+4. In the third column (4-5 years), based on your values and career balance wheel, write what career goals you are striving for in 5 years, what is important to you in your work.
 
